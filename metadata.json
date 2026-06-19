@@ -1,0 +1,6 @@
+{
+  "name": "File Toolkit",
+  "description": "A fully client-side, secure suite for merging, splitting, compressing, rotating, converting, and editing PDFs and images with complete privacy as no files ever leave your device.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
