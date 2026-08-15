@@ -1,20 +1,28 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# File Toolkit
 
-# Run and deploy your AI Studio app
+A versatile, lightweight, browser-based web application designed to process, convert, and manage files efficiently. Built for fast client-side performance and automated deployment via GitHub Actions.
 
-This contains everything you need to run your app locally.
+## 🌟 Key Features
 
-View your app in AI Studio: https://ai.studio/apps/b84a0d4e-2c11-4786-ab27-27c2001ca2b0
+- **Client-Side File Processing:** All file operations run locally within your web browser - ensuring high speed, zero backend overhead, and maximum privacy.
+- **Fast & Responsive Interface:** Clean, intuitive UI optimized across desktop and mobile browsers.
+- **Automated CI/CD:** Integrated GitHub Actions workflow for seamless deployment directly to GitHub Pages.
+- **Zero API Dependencies:** Operates fully standalone with no third-party API keys or external services required.
 
-## Run Locally
+## 🚀 Live Demo
 
-**Prerequisites:**  Node.js
+Access the live application here:  
+👉 [https://ashish-tj-official.github.io/File_Toolkit/](https://ashish-tj-official.github.io/File_Toolkit/)
 
+---
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## 🛠️ Local Development Setup
+
+### Prerequisites
+Make sure you have [Node.js](https://nodejs.org/) installed on your system.
+
+### Installation
+
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/Ashish-TJ-Official/File_Toolkit.git](https://github.com/Ashish-TJ-Official/File_Toolkit.git)
